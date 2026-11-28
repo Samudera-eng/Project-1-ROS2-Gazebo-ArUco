@@ -12,7 +12,7 @@ Robot diferensial di simulasi **melintas dari titik start sampai docking di fini
 | **Nama** | Rianda Galang Samudera |
 | **NIM** | 4222411047 |
 | **Kelas** | Robotika Malam B |
-| **Mata kuliah** | RE 502 |
+| **Mata kuliah** | RET502 |
 | **Tugas** | Project-1 |
 | **Program studi** | Teknik Robotika, Politeknik Negeri Batam |
 | **GitHub** | [@samudera-eng](https://github.com/samudera-eng) |
@@ -21,7 +21,9 @@ Robot diferensial di simulasi **melintas dari titik start sampai docking di fini
 
 ## Video Demo
 
-Video simulasi lengkap (Gazebo dan RViz berdampingan): **[media/demo_simulasi.mp4](media/demo_simulasi.mp4)**
+[![Klik untuk memutar video demo simulasi](docs/images/demo-thumbnail.png)](media/demo_simulasi.mp4)
+
+Klik gambar di atas untuk memutar video (8 menit 22 detik): Gazebo dan RViz berdampingan, robot menelusuri rute dari start sampai dock, LED biru dan hijau menyala di zona masing-masing. Berkas videonya: [media/demo_simulasi.mp4](media/demo_simulasi.mp4).
 
 ---
 
@@ -70,7 +72,7 @@ Arena yang dipakai adalah **arena sisi kiri** pada gambar berikut.
 | 3 | Visualisasi pergerakan robot di RViz | Selesai (pose, jejak, status LED) |
 | 4 | Demo | Video di folder `media/` |
 | 5 | Dokumentasi dan laporan | README ini dan folder `docs/` |
-| 6 | Laporan dikumpulkan dalam bentuk PDF | `docs/Laporan_Project-1_RE502_Rianda_Galang_Samudera.pdf` |
+| 6 | Laporan dikumpulkan dalam bentuk PDF | `docs/Laporan_Project-1_RET502_Rianda_Galang_Samudera.pdf` |
 
 ## Arsitektur Sistem
 
@@ -131,8 +133,8 @@ Project-1-ROS2-Gazebo-ArUco/
 ├── README.md
 ├── setup.sh                  # siapkan repo setelah clone (jalankan sekali)
 ├── docs/
-│   ├── Laporan_Project-1_RE502_Rianda_Galang_Samudera.pdf
-│   ├── Laporan_Project-1_RE502_Rianda_Galang_Samudera.docx
+│   ├── Laporan_Project-1_RET502_Rianda_Galang_Samudera.pdf
+│   ├── Laporan_Project-1_RET502_Rianda_Galang_Samudera.docx
 │   └── images/               # tangkapan layar untuk dokumentasi
 ├── media/                    # video demo (demo_simulasi.mp4)
 ├── meshes/                   # model 3D robot dan bola (body_black.obj.zip diekstrak oleh setup.sh)
@@ -370,5 +372,5 @@ Parameter dapat diubah lewat `--ros-args -p nama:=nilai`.
 
 Laporan lengkap (pendahuluan, landasan teori, perancangan, implementasi, pengujian, analisis masalah, dan kesimpulan):
 
-- [PDF](docs/Laporan_Project-1_RE502_Rianda_Galang_Samudera.pdf)
-- [Word (dapat diedit)](docs/Laporan_Project-1_RE502_Rianda_Galang_Samudera.docx)
+- [PDF](docs/Laporan_Project-1_RET502_Rianda_Galang_Samudera.pdf)
+- [Word (dapat diedit)](docs/Laporan_Project-1_RET502_Rianda_Galang_Samudera.docx)
