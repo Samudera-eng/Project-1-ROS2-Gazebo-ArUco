@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Hasil tangkapan otomatis saat simulasi dijalankan
+screenshots/*
+!screenshots/.gitkeep
+
+# Mesh besar hasil ekstrak (yang disimpan di repo adalah body_black.obj.zip)
+meshes/body_black.obj
+
+# Video mentah yang belum dikompres
+media/*_raw.*
